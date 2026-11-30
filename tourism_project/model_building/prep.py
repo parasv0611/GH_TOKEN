@@ -9,7 +9,7 @@ df.drop(columns=["CustomerID"], inplace=True)   # complete the code: drop the cu
 # raw category values. Encoding them here (e.g. LabelEncoder) would make training
 # and serving use different representations, silently breaking predictions.
 
-target = "_______"  # complete the code to set the name of the column to predict (whether customer purchased the package), 1 if the customer purchased the package, else 0
+target = "ProdTaken"  # complete the code to set the name of the column to predict (whether customer purchased the package), 1 if the customer purchased the package, else 0
 X = df.drop(columns=[target])
 y = df[target]
 
